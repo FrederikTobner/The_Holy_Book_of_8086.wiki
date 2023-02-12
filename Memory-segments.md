@@ -1,4 +1,4 @@
-The memory of computer is divided into four segments:
+The memory used by an 8086 execuable is divided into four segments:
 
 * Code segment (CS)
 * Data segment (DS)
