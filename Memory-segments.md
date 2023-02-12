@@ -1,7 +1,7 @@
 The memory used by an 8086 execuable is divided into four segments:
 
-* Code segment (CS)
-* Data segment (DS)
+* Code segment (CS) - memory segment where the executable program is stored
+* Data segment (DS) - memory segment where the data of the program is stored
 * Extra segment (ES)
 * Stack segment (SS)
 
