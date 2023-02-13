@@ -8,10 +8,10 @@
 | AAS    | AAS      | Adjust accumulator after subtration                                                 |
 | ADC    | ADC A, B | Computes A + B + the prevoius carry and stores the result in A                      |
 | ADD    | ADD A, B | Computes A + B and stores the result in A                                           |
-| CBW    | CBW      | converts signed byte to word                                                        |
-| CWD    | CWD      | converts signed byte to double word                                                 |
-| DAA    | DAA      | decimal adjust accumulator                                                          |
-| DAS    | DAS      | decimal adjust accumulator after subtraction                                        |
+| CBW    | CBW      | Converts signed byte to word                                                        |
+| CWD    | CWD      | Converts signed byte to double word                                                 |
+| DAA    | DAA      | Decimal adjust accumulator                                                          |
+| DAS    | DAS      | Decimal adjust accumulator after subtraction                                        |
 | DEC    | DEC A    | Decrements the value in the specified register by one                               |
 | DIV    | DIV X    | Computes AX / X and stores the result in AX and the remainder in DX                 |
 | DIV    | DIV X    | Computes signed division AX / X and stores the result in AX and the remainder in DX |
@@ -28,11 +28,11 @@
 | AND    | AND A, B  | Performs a bitwise AND operation (with A and B) and stores the result in A          |
 | NOT    | NOT A     | Inverts A and stores the result in A                                                |
 | OR     | OR A, B   | Performs a bitwise OR operation (with A and B) and stores the result in A           |
-| RCL    | RCL A, B  | rotates all bits in A to the left along with carry flag B times                     |
-| RCR    | RCR A, B  | rotates all bits in A to the right along with carry flag B times                    |
-| ROR    | ROR A, B  | rotates all bits in A to the right B times                                          |
-| ROL    | ROL A, B  | rotates all bits in A to the left B times                                           |
-| SHL    | SHL A, B  | shifts each bit in A to the left B times and 0 is stored at LSB position            |
-| SHR    | SHR A, B  | shifts each bit in A to the right B times and 0 is stored at MSB position           |
-| TEST   | TEST A, B | performs bit-wise AND operation and affects the flag register                       |
+| RCL    | RCL A, B  | Rotates all bits in A to the left along with carry flag B times                     |
+| RCR    | RCR A, B  | Rotates all bits in A to the right along with carry flag B times                    |
+| ROR    | ROR A, B  | Rotates all bits in A to the right B times                                          |
+| ROL    | ROL A, B  | Rotates all bits in A to the left B times                                           |
+| SHL    | SHL A, B  | Shifts each bit in A to the left B times and 0 is stored at LSB position            |
+| SHR    | SHR A, B  | Shifts each bit in A to the right B times and 0 is stored at MSB position           |
+| TEST   | TEST A, B | Performs bit-wise AND operation and affects the flag register                       |
 | XOR    | XOR A, B  | Performs a bitwise XOR operation (with A and B) and stores the result in A          |
