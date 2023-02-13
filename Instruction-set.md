@@ -22,3 +22,17 @@
 | SUB    | SUB A, B | Computes A - B and stores the result in A                                           |
 
 ### Logical instructions
+
+| Opcode | Usage     | Description                                                                         |
+|--------|-----------|-------------------------------------------------------------------------------------|
+| AND    | AND A, B  | Performs a bitwise AND operation (with A and B) and stores the result in A          |
+| NOT    | NOT A     | Inverts A and stores the result in A                                                |
+| OR     | OR A, B   | Performs a bitwise OR operation (with A and B) and stores the result in A           |
+| RCL    | RCL A, B  | rotates all bits in D to the left along with carry flag C times                     |
+| RCR    | RCR A, B  | rotates all bits in D to the right along with carry flag C times                    |
+| ROR    | ROR A, B  | rotates all bits in D to the right C times                                          |
+| ROL    | ROL A, B  | rotates all bits in D to the left C times                                           |
+| SHL    | SHL A, B  | shifts each bit in D to the left C times and 0 is stored at LSB position            |
+| SHR    | SHR A, B  | shifts each bit in D to the right C times and 0 is stored at MSB position           |
+| TEST   | TEST A, B | performs bit-wise AND operation and affects the flag register                       |
+| XOR    | XOR A, B  | Performs a bitwise XOR operation (with A and B) and stores the result in A          |
