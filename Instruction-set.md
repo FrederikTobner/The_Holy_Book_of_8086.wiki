@@ -26,7 +26,7 @@
 | Opcode | Usage     | Description                                                                         |
 |--------|-----------|-------------------------------------------------------------------------------------|
 | AND    | AND A, B  | Performs a bitwise AND operation (with A and B) and stores the result in A          |
-| NOT    | NOT A     | Inverts A and stores the result in A                                                |
+| NOT    | NOT A     | Inverts A and stores the result in A (1's complement)                               |
 | OR     | OR A, B   | Performs a bitwise OR operation (with A and B) and stores the result in A           |
 | RCL    | RCL A, B  | Rotates all bits in A to the left along with carry flag B times                     |
 | RCR    | RCR A, B  | Rotates all bits in A to the right along with carry flag B times                    |
