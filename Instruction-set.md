@@ -13,8 +13,8 @@
 | DAA    | DAA      | Decimal adjust accumulator                                                          |
 | DAS    | DAS      | Decimal adjust accumulator after subtraction                                        |
 | DEC    | DEC A    | Decrements the value in the specified register by one                               |
-| DIV    | DIV X    | Computes AX / X and stores the result in AX and the remainder in DX                 |
-| DIV    | DIV X    | Computes signed division AX / X and stores the result in AX and the remainder in DX |
+| DIV    | DIV X    | Computes AX / X and stores the result in AX and the remainder in AH                 |
+| DIV    | DIV X    | Computes signed division AX / X and stores the result in AX and the remainder in AH |
 | INC    | INC A    | Increments the value in the specified register by one                               |
 | MUL    | MUL X    | Computes AX * X and stores the result in AX                                         |
 | NEG    | NEG X    | Negates / stores the 2's complement of the register value in the register           |
